@@ -5,7 +5,6 @@ It aborts unless the bundled text reproduces, filing by filing, the counts that
 practical_10k/cleaning_demo.py wrote to outputs/cleaning_demo_filings.csv, and unless the
 paragraph splitter reproduces practical_10k/data/paragraphs.csv exactly.
 """
-import gzip
 import hashlib
 import json
 import re
@@ -65,7 +64,8 @@ def main():
             for i, p in enumerate(T.split_paragraphs(item1a), start=1):
                 para_rows.append({"para_id": f"{f.firm_id}_{y}_{i:03d}", "words": T.count_words(p), "text": p})
             if f.firm_id == "XOM" and y == 2021:
-                with gzip.open(OUT / "xom_2021_lm_cleaned.txt.gz", "wt", encoding="utf-8", compresslevel=9) as g:
+                # Plain text, not gzip. JupyterLite reads .csv.gz and .txt.gz as text and corrupts them.
+                with open(OUT / "xom_2021_lm_cleaned.txt", "w", encoding="utf-8", newline="\n") as g:
                     g.write(raw)
                 full = T.strip_header(raw)
                 toks = PUNCT.sub(" ", full.lower()).split()
@@ -74,10 +74,13 @@ def main():
                       "XOM 2021 whole-filing tokens")
 
     item = pd.DataFrame(rows)
-    with gzip.open(OUT / "item1a.csv.gz", "wt", encoding="utf-8", compresslevel=9, newline="") as g:
-        item.to_csv(g, index=False)
-    back = pd.read_csv(OUT / "item1a.csv.gz")
-    check(back.text.tolist() == item.text.tolist(), "item1a.csv.gz does not round-trip")
+    with open(OUT / "item1a.csv", "w", encoding="utf-8", newline="") as g:
+        item.to_csv(g, index=False, lineterminator="\n")
+    back = pd.read_csv(OUT / "item1a.csv")
+    check(back.text.tolist() == item.text.tolist(), "item1a.csv does not round-trip")
+    back = (OUT / "xom_2021_lm_cleaned.txt").read_text(encoding="utf-8")
+    check(T.extract_item1a_section(back) == item.query("firm_id == 'XOM' and year == 2021").text.iloc[0],
+          "xom_2021_lm_cleaned.txt does not give the bundled Item 1A")
 
     p = pd.DataFrame(para_rows)
     check(len(p) == len(paras_ref), f"{len(p)} paragraphs against {len(paras_ref)}")

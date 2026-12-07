@@ -40,7 +40,7 @@ def load_item1a():
     """The Item 1A text of the 60 filings, one row per filing, with each firm's group."""
     import pandas as pd
     firms = pd.read_csv(DATA / "firms.csv")
-    item = pd.read_csv(DATA / "item1a.csv.gz")
+    item = pd.read_csv(DATA / "item1a.csv")
     return item.merge(firms[["firm_id", "name", "group"]], on="firm_id")
 
 

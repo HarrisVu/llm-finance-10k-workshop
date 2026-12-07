@@ -78,7 +78,7 @@ FETCH = """if sys.platform == "emscripten" and not Path("textkit.py").exists():
         Path(name).write_bytes(await (await pyodide.http.pyfetch(site + "/files/" + name)).bytes())"""
 
 SETUP = """# Setup. Load the tools and the data that this notebook uses.
-import gzip, json, re, sys
+import json, re, sys
 from collections import Counter
 from pathlib import Path
 
@@ -316,8 +316,8 @@ T.check("Median number of exhibits", stats.N_Exhibits.median(), LECTURE["convers
 
          md("""## Step 5. Look at the cleaned file
 
-The cleaned Exxon Mobil file is bundled in compressed form. The cell below opens it and prints its first lines. The header holds the `FileStats` block and the SEC's own description of the filing, and the report itself starts after the line `</Header>`."""),
-         code("""raw = gzip.open(DATA / "xom_2021_lm_cleaned.txt.gz", "rt", encoding="utf-8").read()
+The cleaned Exxon Mobil file is bundled as a plain text file. The cell below opens it and prints its first lines. The header holds the `FileStats` block and the SEC's own description of the filing, and the report itself starts after the line `</Header>`."""),
+         code("""raw = (DATA / "xom_2021_lm_cleaned.txt").read_text(encoding="utf-8")
 print(raw[:900])"""),
          see("""The `FileStats` block with the two sizes you used in Step 3, then the SEC header with the firm's name, industry code, and fiscal year end."""),
 
@@ -332,7 +332,7 @@ T.check("Median share of the filing's words in Item 1A, percent", share_1a.media
 
          md("""## Step 7. Load the 60 Risk Factors sections
 
-The file `item1a.csv.gz` holds the Item 1A text of all 60 filings, one row per filing, already cut out of the cleaned files. The helper `T.load_item1a()` reads it and adds each firm's name and group. Notebook 2 shows how the section is cut out."""),
+The file `item1a.csv` holds the Item 1A text of all 60 filings, one row per filing, already cut out of the cleaned files. The helper `T.load_item1a()` reads it and adds each firm's name and group. Notebook 2 shows how the section is cut out."""),
          code("""item = T.load_item1a()
 item["words"] = item.text.str.split().str.len()
 print(item.shape)
@@ -386,7 +386,7 @@ T.check("Lone s words in the 60 sections", lone_s, LECTURE["artifacts"]["bare_s_
          md("""## Step 3. Cut out Item 1A
 
 The helper `T.extract_item1a_section()` looks for a heading such as "ITEM 1A. RISK FACTORS" and stops at the next item, such as "ITEM 1B" or "ITEM 2. PROPERTIES". The table of contents also contains the words "Item 1A. Risk Factors", so the rule skips any match shorter than 100 words. The cell below runs it on the whole cleaned Exxon Mobil file and checks that it gives the bundled section."""),
-         code("""raw = gzip.open(DATA / "xom_2021_lm_cleaned.txt.gz", "rt", encoding="utf-8").read()
+         code("""raw = (DATA / "xom_2021_lm_cleaned.txt").read_text(encoding="utf-8")
 section = T.extract_item1a_section(raw)
 print(len(raw.split()), "words in the cleaned filing")
 print(len(section.split()), "words in Item 1A")
@@ -915,7 +915,7 @@ T.check("Hits with word boundaries", int(fixed.sum()), LECTURE["pipelines"]["car
          md("""## Trap 2. Counting the whole filing instead of Item 1A
 
 **The code.** Skip the section step and run the careful rule on the whole cleaned filing. It is less work, and it seems to use more information. The cell runs it on Exxon Mobil's 2021 filing."""),
-         code("""raw = gzip.open(DATA / "xom_2021_lm_cleaned.txt.gz", "rt", encoding="utf-8").read()
+         code("""raw = (DATA / "xom_2021_lm_cleaned.txt").read_text(encoding="utf-8")
 whole_tokens = careful_tokens(T.strip_header(raw))
 xom = stats.query("firm_id == 'XOM' and year == 2021").iloc[0]
 print("Whole filing:", count_hits(whole_tokens), "hits in", len(whole_tokens), "words")
