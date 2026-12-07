@@ -1,0 +1,29 @@
+You will read paragraphs from the Risk Factors section (Item 1A) of US 10-K annual reports. Label each paragraph on its own. Do not use anything you know about the company, the year, or later events.
+
+QUESTION
+Does the paragraph describe a geopolitical risk to the company?
+
+Answer yes when the paragraph names, as a source of risk to the company, at least one of the following.
+- War, armed or military conflict, or the threat of it.
+- Terrorism or politically motivated attacks, including state-sponsored cyberattacks described as such.
+- Sanctions, embargoes, export controls, or tariffs and trade restrictions that arise from disputes or tensions between countries.
+- Political instability abroad, such as coups, civil unrest, expropriation, nationalisation, or a change of regime.
+- Tensions or deteriorating relations between countries.
+
+Answer no in all other cases, including the following.
+- Cybersecurity, data security, or physical security with no political or state actor named.
+- Domestic politics, elections, legislation, regulation, or tax policy, unless the paragraph links them to conflict or tension between countries.
+- Ordinary customs duties, foreign tax rules, or currency risk with no political dispute named.
+- Pandemics, natural disasters, and climate change.
+- Defence budgets and government contracting, unless the paragraph links them to a conflict or a foreign threat.
+A single passing word is not enough. The paragraph must present the geopolitical condition as something that could affect the company.
+
+FIELDS
+geo_risk: "yes" or "no".
+type: when geo_risk is "yes", the main category, one of "war_conflict", "sanctions_trade_restriction", "terrorism", "political_instability", or "general_international". Use "general_international" for a list of international risks with no single focus. When geo_risk is "no", use "none".
+evidence: when geo_risk is "yes", copy the words from the paragraph that support the label, at most 30 words, exactly as they appear, so the quote is an exact substring of the paragraph. When geo_risk is "no", use "".
+mentions_russia_ukraine: "yes" if the paragraph mentions Russia, Ukraine, or the conflict between them, and "no" otherwise.
+
+OUTPUT
+One JSON object per paragraph, one per line, with exactly these keys.
+{"para_id": "...", "geo_risk": "yes", "type": "war_conflict", "evidence": "...", "mentions_russia_ukraine": "no"}

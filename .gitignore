@@ -1,0 +1,7 @@
+_test/
+dist/
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+.jupyterlite.doit.db
+.claude/

@@ -1,0 +1,6 @@
+# For running the notebooks on your own computer.
+jupyterlab>=4
+pandas>=2
+numpy
+scipy
+matplotlib

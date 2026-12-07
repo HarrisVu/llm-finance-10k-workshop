@@ -1,0 +1,31 @@
+firm_id,name,cik,group,sic,filing_date_2021,filing_date_2023,fiscal_year_end_2023,edgar_2021,edgar_2023
+XOM,EXXON MOBIL CORP,34088,direct,2911,20210224,20230222,20221231,https://www.sec.gov/Archives/edgar/data/34088/000003408821000012/,https://www.sec.gov/Archives/edgar/data/34088/000003408823000020/
+CVX,CHEVRON CORP,93410,direct,2911,20210225,20230223,20221231,https://www.sec.gov/Archives/edgar/data/93410/000009341021000009/,https://www.sec.gov/Archives/edgar/data/93410/000009341023000009/
+RTX,RAYTHEON TECHNOLOGIES CORP,101829,direct,3724,20210208,20230207,20221231,https://www.sec.gov/Archives/edgar/data/101829/000010182921000008/,https://www.sec.gov/Archives/edgar/data/101829/000010182923000009/
+BA,BOEING CO,12927,direct,3721,20210201,20230127,20221231,https://www.sec.gov/Archives/edgar/data/12927/000001292721000011/,https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/
+COP,CONOCOPHILLIPS,1163165,direct,2911,20210216,20230216,20221231,https://www.sec.gov/Archives/edgar/data/1163165/000156276221000027/,https://www.sec.gov/Archives/edgar/data/1163165/000116316523000006/
+MPC,Marathon Petroleum Corp,1510295,direct,2911,20210226,20230223,20221231,https://www.sec.gov/Archives/edgar/data/1510295/000151029521000027/,https://www.sec.gov/Archives/edgar/data/1510295/000151029523000012/
+PSX,Phillips 66,1534701,direct,2911,20210224,20230222,20221231,https://www.sec.gov/Archives/edgar/data/1534701/000153470121000074/,https://www.sec.gov/Archives/edgar/data/1534701/000153470123000053/
+OXY,OCCIDENTAL PETROLEUM CORP /DE/,797468,direct,1311,20210226,20230227,20221231,https://www.sec.gov/Archives/edgar/data/797468/000079746821000009/,https://www.sec.gov/Archives/edgar/data/797468/000079746823000011/
+VLO,VALERO ENERGY CORP/TX,1035002,direct,2911,20210223,20230223,20221231,https://www.sec.gov/Archives/edgar/data/1035002/000103500221000051/,https://www.sec.gov/Archives/edgar/data/1035002/000103500223000027/
+LMT,LOCKHEED MARTIN CORP,936468,direct,3760,20210128,20230126,20221231,https://www.sec.gov/Archives/edgar/data/936468/000093646821000013/,https://www.sec.gov/Archives/edgar/data/936468/000093646823000009/
+GM,General Motors Co,1467858,supply,3711,20210210,20230131,20221231,https://www.sec.gov/Archives/edgar/data/1467858/000146785821000037/,https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/
+F,FORD MOTOR CO,37996,supply,3711,20210205,20230203,20221231,https://www.sec.gov/Archives/edgar/data/37996/000003799621000012/,https://www.sec.gov/Archives/edgar/data/37996/000003799623000012/
+TSLA,"Tesla, Inc.",1318605,supply,3711,20210208,20230131,20221231,https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/,https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/
+AVGO,Broadcom Inc.,1730168,supply,3674,20211217,20231214,20231029,https://www.sec.gov/Archives/edgar/data/1730168/000173016821000153/,https://www.sec.gov/Archives/edgar/data/1730168/000173016823000096/
+AMD,ADVANCED MICRO DEVICES INC,2488,supply,3674,20210129,20230227,20221231,https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/,https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/
+MU,MICRON TECHNOLOGY INC,723125,supply,3674,20211008,20231006,20230831,https://www.sec.gov/Archives/edgar/data/723125/000072312521000065/,https://www.sec.gov/Archives/edgar/data/723125/000072312523000054/
+ADI,ANALOG DEVICES INC,6281,supply,3674,20211203,20231121,20231028,https://www.sec.gov/Archives/edgar/data/6281/000000628121000294/,https://www.sec.gov/Archives/edgar/data/6281/000000628123000203/
+NVDA,NVIDIA CORP,1045810,supply,3674,20210226,20230224,20230129,https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/,https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/
+PCAR,PACCAR INC,75362,supply,3711,20210217,20230222,20221231,https://www.sec.gov/Archives/edgar/data/75362/000156459021006370/,https://www.sec.gov/Archives/edgar/data/75362/000156459023002203/
+TXN,TEXAS INSTRUMENTS INC,97476,supply,3674,20210205,20230203,20221231,https://www.sec.gov/Archives/edgar/data/97476/000009747621000006/,https://www.sec.gov/Archives/edgar/data/97476/000009747623000007/
+DUK,Duke Energy CORP,1326160,domestic,4931,20210225,20230227,20221231,https://www.sec.gov/Archives/edgar/data/1326160/000132616021000063/,https://www.sec.gov/Archives/edgar/data/1326160/000132616023000073/
+NEE,NEXTERA ENERGY INC,753308,domestic,4911,20210212,20230217,20221231,https://www.sec.gov/Archives/edgar/data/753308/000075330821000014/,https://www.sec.gov/Archives/edgar/data/753308/000075330823000019/
+SO,SOUTHERN CO,92122,domestic,4911,20210218,20230216,20221231,https://www.sec.gov/Archives/edgar/data/92122/000009212221000006/,https://www.sec.gov/Archives/edgar/data/92122/000009212223000012/
+PCG,PG&E Corp,1004980,domestic,4931,20210225,20230223,20221231,https://www.sec.gov/Archives/edgar/data/1004980/000100498021000007/,https://www.sec.gov/Archives/edgar/data/1004980/000100498023000029/
+D,"DOMINION ENERGY, INC",715957,domestic,4911,20210225,20230221,20221231,https://www.sec.gov/Archives/edgar/data/715957/000156459021008442/,https://www.sec.gov/Archives/edgar/data/715957/000095017023003287/
+EXC,EXELON CORP,1109357,domestic,4931,20210224,20230214,20221231,https://www.sec.gov/Archives/edgar/data/1109357/000110935721000022/,https://www.sec.gov/Archives/edgar/data/1109357/000110935723000018/
+AEP,AMERICAN ELECTRIC POWER CO INC,4904,domestic,4911,20210225,20230223,20221231,https://www.sec.gov/Archives/edgar/data/4904/000000490421000010/,https://www.sec.gov/Archives/edgar/data/4904/000000490423000011/
+SRE,SEMPRA ENERGY,1032208,domestic,4932,20210225,20230228,20221231,https://www.sec.gov/Archives/edgar/data/1032208/000103220821000007/,https://www.sec.gov/Archives/edgar/data/1032208/000103220823000008/
+ED,CONSOLIDATED EDISON INC,1047862,domestic,4931,20210218,20230216,20221231,https://www.sec.gov/Archives/edgar/data/1047862/000104786221000049/,https://www.sec.gov/Archives/edgar/data/1047862/000104786223000038/
+XEL,XCEL ENERGY INC,72903,domestic,4931,20210217,20230223,20221231,https://www.sec.gov/Archives/edgar/data/72903/000007290321000012/,https://www.sec.gov/Archives/edgar/data/72903/000007290323000007/

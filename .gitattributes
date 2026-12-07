@@ -1,0 +1,2 @@
+# Keep the data byte for byte on every system, so the checks in the notebooks match.
+content/data/** -text

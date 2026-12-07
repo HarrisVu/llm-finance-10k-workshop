@@ -1,0 +1,101 @@
+para_id,sample_stratum,geo_risk,type,evidence,mentions_russia_ukraine,labeller,label_date,prompt_sha256_16
+XOM_2021_009,flagged,yes,sanctions_trade_restriction,sanctions imposed by the United States or by other jurisdictions where we do business that may prohibit ExxonMobil or certain of its affiliates from doing business in certain countries,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XOM_2021_010,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XOM_2021_012,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XOM_2023_009,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XOM_2023_010,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XOM_2023_014,flagged,yes,political_instability,Legal remedies available to compensate us for expropriation or other takings may be inadequate.,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+CVX_2021_025,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+RTX_2021_056,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+RTX_2021_081,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+RTX_2023_031,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+BA_2021_058,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+BA_2021_069,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+BA_2021_074,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+BA_2021_075,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+COP_2021_003,flagged,yes,war_conflict,continued uncertainty caused by armed hostilities in various oil-producing regions around the globe,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+COP_2023_033,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MPC_2021_040,flagged,yes,general_international,We are subject to risks arising from our operations outside the United States and generally to worldwide political and economic developments.,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MPC_2023_008,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MPC_2023_035,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MPC_2023_057,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MPC_2023_125,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+OXY_2021_034,flagged,yes,general_international,"countries affected by political instability, nationalizations, corruption, armed conflict, terrorism, insurgency, civil unrest, security problems, labor unrest, OPEC production restrictions, equipment import restrictions and sanctions",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+OXY_2023_002,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+VLO_2021_054,flagged,yes,sanctions_trade_restriction,the imposition of tariffs or other trade barriers with other countries could affect our ability to obtain feedstocks from international sources,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+VLO_2023_004,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+VLO_2023_021,flagged,yes,sanctions_trade_restriction,"(such as in response to the Russia-Ukraine conflict) have impacted and may continue to impact trade flows, and have limited and may continue to limit our access to business",yes,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+VLO_2023_025,flagged,yes,general_international,"expropriation or impoundment of assets, failure of foreign governments and state-owned entities to honor their contracts",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2021_006,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2021_011,flagged,yes,general_international,"political unrest, the occurrence of a contagious disease or illness, including COVID-19",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2021_023,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2021_028,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2023_017,flagged,yes,general_international,"Geopolitical risk, fluctuations in supply and demand, fluctuations in interest rates, any weakening of the U.S. dollar and other economic and political factors have created",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2023_018,flagged,yes,sanctions_trade_restriction,continued U.S.-China trade tensions or weakening economic conditions in China,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2023_024,flagged,yes,general_international,"political uncertainty, instability, civil unrest, government controls over certain sectors (including as a result of Russia's invasion of Ukraine and related impacts of the global",yes,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+GM_2023_033,flagged,yes,war_conflict,"intensification of state-sponsored cybersecurity attacks during periods of geopolitical conflict, such as the ongoing conflict in Ukraine",yes,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+F_2021_016,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_054,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_073,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_096,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_138,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_152,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2021_172,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2023_084,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2023_092,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2023_094,flagged,yes,war_conflict,"political unrest, military conflicts, geopolitical turmoil, trade tensions, government orders",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AVGO_2023_207,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AMD_2021_037,flagged,yes,general_international,Worldwide political conditions may adversely affect demand for our products.,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AMD_2021_158,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AMD_2023_013,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AMD_2023_084,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AMD_2023_166,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MU_2023_029,flagged,yes,political_instability,"political and economic instability, including instability resulting from domestic and international conflicts; government actions or civil unrest preventing the flow of products and materials",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+MU_2023_073,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+ADI_2021_018,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+ADI_2021_073,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+ADI_2023_003,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+ADI_2023_004,flagged,yes,war_conflict,the ongoing conflicts between Israel and Hamas and between Russia and Ukraine,yes,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+ADI_2023_064,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2021_063,flagged,yes,general_international,international economic and political conditions and other political tensions between countries in which we do business,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2021_091,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2023_008,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2023_070,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2023_078,flagged,yes,political_instability,"its potential to increase political instability in regions where we, our customers, partners and our vendors do business",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2023_088,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NVDA_2023_096,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCAR_2023_012,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+TXN_2021_031,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+TXN_2023_007,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+DUK_2021_053,flagged,yes,terrorism,terrorist or cyberattacks or other acts of war,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+DUK_2023_057,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+DUK_2023_063,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2021_063,flagged,yes,general_international,"Factors that influence supply and demand include operational issues, natural disasters, weather, political instability, conflicts, new discoveries",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2021_082,flagged,yes,terrorism,"severe weather, terrorist activities or cyber incidents",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2021_118,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2023_037,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2023_039,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2023_057,flagged,yes,terrorism,"geopolitical factors, terrorist acts and threats, as well as cyberattacks and other disruptive activities of individuals or groups",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2023_080,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+NEE_2023_100,flagged,yes,terrorism,the threat of a terrorist attack or cyber incident,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+SO_2021_067,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+SO_2023_022,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+SO_2023_032,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2021_021,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2021_065,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2021_159,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2023_007,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2023_147,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+PCG_2023_151,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+D_2023_050,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+EXC_2021_116,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+EXC_2023_012,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+EXC_2023_029,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+EXC_2023_062,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+AEP_2021_041,flagged,yes,terrorism,terrorism (including cyber-terrorism),no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+SRE_2021_184,flagged,yes,general_international,"subjects us to significant and complex management, security, political, legal, economic and financial risks that vary by country",no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+SRE_2023_078,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XEL_2021_073,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XEL_2023_063,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XEL_2023_073,flagged,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7
+XEL_2023_109,unflagged_random,no,none,,no,"Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Code subagents, one paragraph per decision",2026-11-08,d252fd6eafd54ee7

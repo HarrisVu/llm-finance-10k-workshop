@@ -1,0 +1,224 @@
+{
+ "conversion": {
+  "XOM_2021_gross_bytes": 21572229,
+  "XOM_2021_net_bytes": 362161,
+  "median_net_over_gross_pct": 1.79,
+  "min_net_over_gross_pct": 0.59,
+  "max_net_over_gross_pct": 4.56,
+  "median_html_share_of_gross_pct": 38.1,
+  "median_exhibits": 14.5,
+  "filings_with_nonascii": 0,
+  "median_item1a_share_of_words_pct": 8.8,
+  "median_item1a_words": 9349,
+  "median_full_words": 79294
+ },
+ "artifacts": {
+  "filings_with_toc_in_item1a": 28,
+  "toc_lines_in_item1a": 367,
+  "filings_with_page_number_lines": 57,
+  "bare_s_tokens": 2358,
+  "bare_s_per1000": 4.0,
+  "bare_s_after_punct_removal": 4204,
+  "bare_s_after_punct_removal_per1000": 7.13
+ },
+ "pipelines": {
+  "careful": {
+   "total_hits": 527,
+   "mean_per1000": 0.932,
+   "mean_rise_2021_2023": 0.212,
+   "firms_rising": 20,
+   "spearman_with_careful": 1.0,
+   "group_rise": {
+    "direct": 0.118,
+    "domestic": 0.145,
+    "supply": 0.374
+   }
+  },
+  "whole_filing": {
+   "total_hits": 1159,
+   "mean_per1000": 0.21,
+   "mean_rise_2021_2023": 0.077,
+   "firms_rising": 25,
+   "spearman_with_careful": 0.49,
+   "group_rise": {
+    "direct": 0.137,
+    "domestic": 0.003,
+    "supply": 0.091
+   }
+  },
+  "no_lowercase": {
+   "total_hits": 499,
+   "mean_per1000": 0.881,
+   "mean_rise_2021_2023": 0.208,
+   "firms_rising": 20,
+   "spearman_with_careful": 0.98,
+   "group_rise": {
+    "direct": 0.145,
+    "domestic": 0.148,
+    "supply": 0.333
+   }
+  },
+  "punctuation_kept": {
+   "total_hits": 371,
+   "mean_per1000": 0.629,
+   "mean_rise_2021_2023": 0.184,
+   "firms_rising": 20,
+   "spearman_with_careful": 0.813,
+   "group_rise": {
+    "direct": 0.116,
+    "domestic": 0.132,
+    "supply": 0.305
+   }
+  },
+  "substring_match": {
+   "total_hits": 1367,
+   "mean_per1000": 2.252,
+   "mean_rise_2021_2023": 0.422,
+   "firms_rising": 22,
+   "spearman_with_careful": 0.524,
+   "group_rise": {
+    "direct": -0.012,
+    "domestic": 0.206,
+    "supply": 1.072
+   }
+  }
+ },
+ "substring_false_hits_top": [
+  [
+   "software",
+   225
+  ],
+  [
+   "warranty",
+   78
+  ],
+  [
+   "forward",
+   62
+  ],
+  [
+   "award",
+   60
+  ],
+  [
+   "awards",
+   55
+  ],
+  [
+   "hardware",
+   47
+  ],
+  [
+   "carryforwards",
+   40
+  ],
+  [
+   "toward",
+   34
+  ],
+  [
+   "vmware",
+   28
+  ],
+  [
+   "ransomware",
+   23
+  ],
+  [
+   "malware",
+   22
+  ],
+  [
+   "delaware",
+   21
+  ]
+ ],
+ "substring_false_hits_total": 840,
+ "tokenization": {
+  "vocab_size": 30522,
+  "max_positions": 512,
+  "documented_example": [
+   "i",
+   "have",
+   "a",
+   "new",
+   "gp",
+   "##u",
+   "!"
+  ],
+  "example": "Russia s invasion of Ukraine has significantly elevated global geopolitical tensions and security concerns.",
+  "example_words_wordlist": [
+   "russia",
+   "s",
+   "invasion",
+   "of",
+   "ukraine",
+   "has",
+   "significantly",
+   "elevated",
+   "global",
+   "geopolitical",
+   "tensions",
+   "and",
+   "security",
+   "concerns"
+  ],
+  "example_wordpiece": [
+   "russia",
+   "s",
+   "invasion",
+   "of",
+   "ukraine",
+   "has",
+   "significantly",
+   "elevated",
+   "global",
+   "geo",
+   "##pol",
+   "##itical",
+   "tensions",
+   "and",
+   "security",
+   "concerns",
+   "."
+  ],
+  "list_words_wordpiece": {
+   "war": [
+    "war"
+   ],
+   "wars": [
+    "wars"
+   ],
+   "military": [
+    "military"
+   ],
+   "geopolitical": [
+    "geo",
+    "##pol",
+    "##itical"
+   ],
+   "terrorism": [
+    "terrorism"
+   ],
+   "terrorist": [
+    "terrorist"
+   ],
+   "terrorists": [
+    "terrorists"
+   ],
+   "sanctions": [
+    "sanctions"
+   ],
+   "invasion": [
+    "invasion"
+   ],
+   "hostilities": [
+    "hostilities"
+   ]
+  },
+  "tokens_per_word_item1a": 1.208,
+  "median_item1a_tokens": 11274,
+  "median_chunks_510": 23
+ },
+ "checks_failed": []
+}

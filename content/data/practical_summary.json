@@ -1,0 +1,302 @@
+{
+  "spearman_2023": {
+    "keyword_per_1000 vs proximity_per_1000": {
+      "rho": 0.834,
+      "p": 0.0
+    },
+    "keyword_per_1000 vs llm_share_pct": {
+      "rho": 0.773,
+      "p": 0.0
+    },
+    "proximity_per_1000 vs llm_share_pct": {
+      "rho": 0.617,
+      "p": 0.0003
+    }
+  },
+  "spearman_change": {
+    "keyword_per_1000 vs proximity_per_1000": {
+      "rho": 0.729,
+      "p": 0.0
+    },
+    "keyword_per_1000 vs llm_share_pct": {
+      "rho": 0.753,
+      "p": 0.0
+    },
+    "proximity_per_1000 vs llm_share_pct": {
+      "rho": 0.601,
+      "p": 0.0004
+    }
+  },
+  "top_fifth_overlap_2023": {
+    "keyword_per_1000 vs proximity_per_1000": 4,
+    "keyword_per_1000 vs llm_share_pct": 4,
+    "proximity_per_1000 vs llm_share_pct": 4
+  },
+  "top_fifth_firms_2023": {
+    "keyword_per_1000": [
+      "BA",
+      "LMT",
+      "NVDA",
+      "PCAR",
+      "RTX",
+      "XOM"
+    ],
+    "proximity_per_1000": [
+      "CVX",
+      "GM",
+      "LMT",
+      "NVDA",
+      "PCAR",
+      "RTX"
+    ],
+    "llm_share_pct": [
+      "GM",
+      "NVDA",
+      "PCAR",
+      "RTX",
+      "VLO",
+      "XOM"
+    ]
+  },
+  "top_fifth_overlap_change": {
+    "keyword_per_1000 vs proximity_per_1000": 6,
+    "keyword_per_1000 vs llm_share_pct": 4,
+    "proximity_per_1000 vs llm_share_pct": 4
+  },
+  "change_by_group": {
+    "keyword_per_1000": {
+      "direct": {
+        "mean": 0.21,
+        "se": 0.353,
+        "firms_rising": 4
+      },
+      "supply": {
+        "mean": 0.892,
+        "se": 0.256,
+        "firms_rising": 9
+      },
+      "domestic": {
+        "mean": 0.294,
+        "se": 0.162,
+        "firms_rising": 7
+      },
+      "direct_minus_domestic": {
+        "diff": -0.085,
+        "t": -0.22,
+        "p": 0.8309
+      },
+      "supply_minus_domestic": {
+        "diff": 0.598,
+        "t": 1.97,
+        "p": 0.0671
+      },
+      "expected_order_holds": false
+    },
+    "proximity_per_1000": {
+      "direct": {
+        "mean": 0.204,
+        "se": 0.158,
+        "firms_rising": 6
+      },
+      "supply": {
+        "mean": 0.327,
+        "se": 0.13,
+        "firms_rising": 7
+      },
+      "domestic": {
+        "mean": 0.099,
+        "se": 0.097,
+        "firms_rising": 5
+      },
+      "direct_minus_domestic": {
+        "diff": 0.105,
+        "t": 0.56,
+        "p": 0.5808
+      },
+      "supply_minus_domestic": {
+        "diff": 0.228,
+        "t": 1.41,
+        "p": 0.178
+      },
+      "expected_order_holds": false
+    },
+    "llm_share_pct": {
+      "direct": {
+        "mean": 1.092,
+        "se": 1.682,
+        "firms_rising": 5
+      },
+      "supply": {
+        "mean": 3.859,
+        "se": 1.092,
+        "firms_rising": 9
+      },
+      "domestic": {
+        "mean": 1.235,
+        "se": 0.644,
+        "firms_rising": 7
+      },
+      "direct_minus_domestic": {
+        "diff": -0.143,
+        "t": -0.08,
+        "p": 0.938
+      },
+      "supply_minus_domestic": {
+        "diff": 2.624,
+        "t": 2.07,
+        "p": 0.0567
+      },
+      "expected_order_holds": false
+    }
+  },
+  "overall_change": {
+    "keyword_per_1000": {
+      "mean": 0.465,
+      "firms_rising": 20,
+      "wilcoxon_p": 0.0058
+    },
+    "proximity_per_1000": {
+      "mean": 0.21,
+      "firms_rising": 18,
+      "wilcoxon_p": 0.0248
+    },
+    "llm_share_pct": {
+      "mean": 2.062,
+      "firms_rising": 21,
+      "wilcoxon_p": 0.0062
+    }
+  },
+  "yes_paragraphs_by_group_year": {
+    "direct_2021": {
+      "geopolitical": 65,
+      "geopolitical_words": 9244,
+      "war_conflict": 8,
+      "russia_ukraine": 3
+    },
+    "direct_2023": {
+      "geopolitical": 66,
+      "geopolitical_words": 10897,
+      "war_conflict": 16,
+      "russia_ukraine": 16
+    },
+    "supply_2021": {
+      "geopolitical": 49,
+      "geopolitical_words": 6751,
+      "war_conflict": 5,
+      "russia_ukraine": 0
+    },
+    "supply_2023": {
+      "geopolitical": 63,
+      "geopolitical_words": 10897,
+      "war_conflict": 14,
+      "russia_ukraine": 13
+    },
+    "domestic_2021": {
+      "geopolitical": 35,
+      "geopolitical_words": 4635,
+      "war_conflict": 2,
+      "russia_ukraine": 0
+    },
+    "domestic_2023": {
+      "geopolitical": 43,
+      "geopolitical_words": 6247,
+      "war_conflict": 9,
+      "russia_ukraine": 6
+    }
+  },
+  "change_by_group_original_patterns": {
+    "keyword_per_1000": {
+      "direct": {
+        "mean": 0.26,
+        "se": 0.315,
+        "firms_rising": 5
+      },
+      "supply": {
+        "mean": 0.771,
+        "se": 0.218,
+        "firms_rising": 9
+      },
+      "domestic": {
+        "mean": 0.286,
+        "se": 0.154,
+        "firms_rising": 7
+      },
+      "direct_minus_domestic": {
+        "diff": -0.027,
+        "t": -0.08,
+        "p": 0.9405
+      },
+      "supply_minus_domestic": {
+        "diff": 0.484,
+        "t": 1.81,
+        "p": 0.0884
+      },
+      "expected_order_holds": false
+    },
+    "proximity_per_1000": {
+      "direct": {
+        "mean": 0.206,
+        "se": 0.149,
+        "firms_rising": 6
+      },
+      "supply": {
+        "mean": 0.327,
+        "se": 0.118,
+        "firms_rising": 7
+      },
+      "domestic": {
+        "mean": 0.081,
+        "se": 0.091,
+        "firms_rising": 5
+      },
+      "direct_minus_domestic": {
+        "diff": 0.125,
+        "t": 0.72,
+        "p": 0.4818
+      },
+      "supply_minus_domestic": {
+        "diff": 0.246,
+        "t": 1.66,
+        "p": 0.1157
+      },
+      "expected_order_holds": false
+    }
+  },
+  "filter_audit": {
+    "flagged_paragraphs": 942,
+    "flagged_labelled_yes": 321,
+    "precision_of_filter_pct": 34.1,
+    "unflagged_paragraphs": 4998,
+    "unflagged_sampled": 300,
+    "unflagged_sample_yes": 3,
+    "unflagged_yes_rate_pct": 1.0,
+    "unflagged_yes_rate_ci95_pct": [
+      0.2,
+      2.9
+    ],
+    "estimated_geopolitical_paragraphs_missed": 50,
+    "estimated_recall_of_filter_pct": 86.5,
+    "estimated_recall_of_filter_word_weighted_pct": 83.3
+  },
+  "label_agreement": {
+    "paragraphs": 100,
+    "agree_pct": 95.0,
+    "cohen_kappa": 0.865,
+    "yes_first": 23,
+    "yes_second": 26,
+    "type_agree_pct_when_both_yes": 81.8
+  },
+  "russia_ukraine_paragraphs": {
+    "2021": 3,
+    "2023": 35
+  },
+  "firms_mentioning_russia_ukraine_2023": 18,
+  "corpus": {
+    "firms": 30,
+    "filings": 60,
+    "paragraphs": 5940,
+    "labelled_paragraphs": 1242,
+    "median_item1a_words": 9344.0
+  },
+  "security_only_no_paragraphs": 261
+}
