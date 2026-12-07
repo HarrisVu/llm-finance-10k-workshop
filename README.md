@@ -69,4 +69,6 @@ The `instructor` folder rebuilds and tests everything. It needs the original wor
 3. `python instructor/run_all.py` runs every notebook from top to bottom and stops at the first error.
 4. `jupyter lite build --contents content --output-dir dist`, after `pip install -r requirements-site.txt`, builds the website locally.
 
+A browser that has opened a notebook keeps its own saved copy, and that copy hides any later update of the website. To see the new version, delete the notebook in the file list and reload the page. Data files must stay uncompressed, because the browser version reads a file such as `item1a.csv.gz` as text and corrupts it.
+
 The data are for teaching. The Item 1A text of the 60 filings comes from the cleaned 10-X files that Tim Loughran and Bill McDonald publish in the Software Repository for Accounting and Finance (SRAF) at the University of Notre Dame. SRAF provides these files for non-commercial use only, so the text here should not be used commercially. The word list in the notebooks is a ten-word list for teaching, not a research measure.
