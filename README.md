@@ -69,4 +69,4 @@ The `instructor` folder rebuilds and tests everything. It needs the original wor
 3. `python instructor/run_all.py` runs every notebook from top to bottom and stops at the first error.
 4. `jupyter lite build --contents content --output-dir dist`, after `pip install -r requirements-site.txt`, builds the website locally.
 
-The data are for teaching. The cleaned 10-K text comes from Loughran and McDonald's repository at the University of Notre Dame, which provides it for non-commercial purposes.
+The data are for teaching. The Item 1A text of the 60 filings comes from the cleaned 10-X files that Tim Loughran and Bill McDonald publish in the Software Repository for Accounting and Finance (SRAF) at the University of Notre Dame. SRAF provides these files for non-commercial use only, so the text here should not be used commercially. The word list in the notebooks is a ten-word list for teaching, not a research measure.
